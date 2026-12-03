@@ -1,0 +1,20 @@
+# DHS individual-level datasets
+*.DTA
+*.dta
+*.sav
+*.por
+
+# Private research files
+*.docx
+*.xlsx
+*.pdf
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
